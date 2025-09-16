@@ -1,0 +1,25 @@
+[0.351s] Invoking command in '/home/jianwen/code/mirror/build/tele_opt_pkg': CONDA_PROMPT_MODIFIER=(isaac) PYTHONPATH=/home/jianwen/code/mirror/build/tele_opt_pkg/prefix_override:/home/jianwen/miniconda3/envs/isaac/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/jianwen/code/mirror/install/tele_opt_pkg/lib/python3.10/site-packages:/home/jianwen/code/mirror/install/interfaces/lib/python3.10/site-packages:/home/jianwen/code/mirror/build/tele_opt_pkg:/home/jianwen/code/mirror/install/tele_opt_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /home/jianwen/miniconda3/envs/isaac/bin/python3.10 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jianwen/code/mirror/build/tele_opt_pkg/build --no-deps symlink_data
+[0.435s] /home/jianwen/miniconda3/envs/isaac/lib/python3.10/site-packages/setuptools/_distutils/dist.py:289: UserWarning: Unknown distribution option: 'tests_require'
+[0.435s]   warnings.warn(msg)
+[0.494s] running develop
+[0.561s] running egg_info
+[0.567s] creating tele_opt_pkg.egg-info
+[0.567s] writing tele_opt_pkg.egg-info/PKG-INFO
+[0.568s] writing dependency_links to tele_opt_pkg.egg-info/dependency_links.txt
+[0.568s] writing entry points to tele_opt_pkg.egg-info/entry_points.txt
+[0.568s] writing requirements to tele_opt_pkg.egg-info/requires.txt
+[0.568s] writing top-level names to tele_opt_pkg.egg-info/top_level.txt
+[0.568s] writing manifest file 'tele_opt_pkg.egg-info/SOURCES.txt'
+[0.580s] reading manifest file 'tele_opt_pkg.egg-info/SOURCES.txt'
+[0.581s] writing manifest file 'tele_opt_pkg.egg-info/SOURCES.txt'
+[0.587s] running build_ext
+[0.588s] Creating /home/jianwen/code/mirror/install/tele_opt_pkg/lib/python3.10/site-packages/tele-opt-pkg.egg-link (link to .)
+[0.588s] Installing hand_simulator_node script to /home/jianwen/code/mirror/install/tele_opt_pkg/lib/tele_opt_pkg
+[0.588s] Installing hand_tracker_node script to /home/jianwen/code/mirror/install/tele_opt_pkg/lib/tele_opt_pkg
+[0.588s] 
+[0.588s] Installed /home/jianwen/code/mirror/build/tele_opt_pkg
+[0.588s] running symlink_data
+[0.588s] creating /home/jianwen/code/mirror/install/tele_opt_pkg/share/ament_index/resource_index/packages
+[0.589s] symbolically linking /home/jianwen/code/mirror/build/tele_opt_pkg/resource/tele_opt_pkg -> /home/jianwen/code/mirror/install/tele_opt_pkg/share/ament_index/resource_index/packages
+[0.589s] symbolically linking /home/jianwen/code/mirror/build/tele_opt_pkg/package.xml -> /home/jianwen/code/mirror/install/tele_opt_pkg/share/tele_opt_pkg
+[0.606s] Invoked command in '/home/jianwen/code/mirror/build/tele_opt_pkg' returned '0': CONDA_PROMPT_MODIFIER=(isaac) PYTHONPATH=/home/jianwen/code/mirror/build/tele_opt_pkg/prefix_override:/home/jianwen/miniconda3/envs/isaac/lib/python3.10/site-packages/colcon_core/task/python/colcon_distutils_commands:/home/jianwen/code/mirror/install/tele_opt_pkg/lib/python3.10/site-packages:/home/jianwen/code/mirror/install/interfaces/lib/python3.10/site-packages:/home/jianwen/code/mirror/build/tele_opt_pkg:/home/jianwen/code/mirror/install/tele_opt_pkg/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages /home/jianwen/miniconda3/envs/isaac/bin/python3.10 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jianwen/code/mirror/build/tele_opt_pkg/build --no-deps symlink_data

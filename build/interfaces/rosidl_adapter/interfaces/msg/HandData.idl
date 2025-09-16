@@ -1,0 +1,26 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from interfaces/msg/HandData.msg
+// generated code does not contain a copyright notice
+
+
+module interfaces {
+  module msg {
+    struct HandData {
+      double index;
+
+      double middle;
+
+      double pinky;
+
+      double ring;
+
+      double thumb_yaw;
+
+      double thumb_pitch;
+
+      sequence<double> h;
+
+      string hand_label;
+    };
+  };
+};

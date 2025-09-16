@@ -1,0 +1,14 @@
+ros2 pkg create --build-type ament_cmake interfaces
+ros2 pkg create --build-type ament_python --node-name hand_tracker_node tele_opt_pkg
+
+rm -rf build install log
+colcon build --symlink-install --packages-select interfaces
+colcon build --symlink-install --packages-select tele_opt_pkg
+
+source install/setup.bash
+ros2 run tele_opt_pkg hand_tracker_node
+
+cd /home/jianwen/code/mirror/src/tele_opt_pkg/tele_opt_pkg
+source /home/jianwen/code/mirror/setup_isaacsim_env.sh
+source /home/jianwen/code/mirror/install/setup.sh
+ros2 run tele_opt_pkg hand_simulator_node

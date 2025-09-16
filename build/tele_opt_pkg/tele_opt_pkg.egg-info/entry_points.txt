@@ -1,0 +1,3 @@
+[console_scripts]
+hand_simulator_node = tele_opt_pkg.hand_simulator_node:main
+hand_tracker_node = tele_opt_pkg.hand_tracker_node:main
